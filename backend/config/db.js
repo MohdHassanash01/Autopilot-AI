@@ -1,0 +1,20 @@
+import mongoose from "mongoose";
+
+export async function connectDB() {
+  const mongoUri = process.env.MONGODB_URI;
+
+  if (!mongoUri) {
+    throw new Error("MONGODB_URI is missing in .env");
+  }
+  try {
+    await mongoose.connect(mongoUri);
+
+    console.log("MongoDB connected successfully");
+  } catch (error) {
+    console.log({
+      success: false,
+      message: "mongoDb connection failed..",
+      error: error.message,
+    });
+  }
+}
