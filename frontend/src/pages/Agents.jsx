@@ -62,6 +62,8 @@ function Agents() {
     loadAgents();
   }, []);
 
+
+
   const handleDelete = async (agent) => {
     const agentId = agent._id ?? agent.id;
 
@@ -91,6 +93,8 @@ function Agents() {
     }
   };
 
+
+  
   const filteredAgents = agents.filter((agent) => {
     const query = search.toLowerCase();
 

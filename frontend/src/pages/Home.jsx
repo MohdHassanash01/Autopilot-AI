@@ -879,7 +879,8 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="z-20 w-full shrink-0 px-3 pb-3 pt-2 sm:px-5 sm:pb-4">
+            <div className="z-20 w-full shrink-0 px-3 pb-3 pt-2 sm:px-5 sm:pb-4 ">
+
               <form
                 onSubmit={handleSubmit}
                 className={`mx-auto w-full max-w-2xl rounded-2xl p-3 transition-colors focus-within:border-white/25 ${darkPanel}`}
