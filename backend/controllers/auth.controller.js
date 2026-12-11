@@ -4,13 +4,24 @@ import jwt from "jsonwebtoken";
 import User from "../models/user.model.js";
 import { app } from "../config/firebase.js";
 
+// ---- for local ------
+// const cookieOptions = {
+//   httpOnly: true,
+//   secure: false,
+//   sameSite: "strict",
+//   maxAge: 7 * 24 * 60 * 60 * 1000,
+// };
+
+
+// --- for production ----
 
 const cookieOptions = {
   httpOnly: true,
-  secure: false,
-  sameSite: "strict",
+  secure: true,
+  sameSite: "none",
   maxAge: 7 * 24 * 60 * 60 * 1000,
 };
+
 
 export const login = async (req, res) => {
   try {
